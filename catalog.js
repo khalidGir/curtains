@@ -25,13 +25,14 @@ const fabrics = [
   {code:'HB-117',en:'Charcoal Velvet',am:'ከሰል ግራጫ',cat:'grey',collection:'Lalibela Textures',collectionAm:'ግራጫ ቀለሞች',desc:'A rich charcoal velvet with a light-catching pile.',descAm:'ብርሃንን በውበት የሚያንጸባርቅ ጥልቅ የከሰል ግራጫ ቬልቬት።',use:'Bedrooms · Boardrooms',useAm:'መኝታ ቤት · የስብሰባ ክፍል'},
   {code:'HB-118',en:'Oyster Satin',am:'ኦይስተር ነጸብራቅ',cat:'neutral',collection:'Aster Neutrals',collectionAm:'ሞቅ ያሉ ቀለሞች',desc:'A light oyster neutral with a graceful glow.',descAm:'ቀላል ኦይስተር ቀለም ከረጋ ያለ ነጸብራቅ ጋር።',use:'Dining rooms · Suites',useAm:'መመገቢያ · ስዊት'},
   {code:'HB-119',en:'Lake Tana Lace',am:'ጣና ሰማያዊ ሼር',cat:'sheer blue',collection:'Blue Nile Sheers',collectionAm:'ሰማያዊ ሼር',desc:'An airy open weave with a blue botanical motif.',descAm:'ከሰማያዊ የቅጠል ጥለት ጋር ብርሃንን የሚያሳልፍ ሼር።',use:'Living rooms · Verandas',useAm:'ሳሎን · በረንዳ'},
-  {code:'HB-120',en:'Frosted Pearl',am:'የቀዘቀዘ ዕንቁ',cat:'grey',collection:'Lalibela Textures',collectionAm:'ግራጫ ቀለሞች',desc:'A pearl-grey finish with a fine light-catching grain.',descAm:'ረቂቅ ነጸብራቅና የዕንቁ መልክ ያለው ፈዛዛ ግራጫ።',use:'Apartments · Offices',useAm:'አፓርታማ · ቢሮ'}
+  {code:'HB-120',en:'Frosted Pearl',am:'የቀዘቀዘ ዕንቁ',cat:'grey',collection:'Lalibela Textures',collectionAm:'ግራጫ ቀለሞች',desc:'A pearl-grey finish with a fine light-catching grain.',descAm:'ረቂቅ ነጸብራቅና የዕንቁ መልክ ያለው ፈዛዛ ግራጫ።',use:'Apartments · Offices',useAm:'አፓርታማ · ቢሮ'},
+  {code:'HB-121',en:'Midnight Weave',am:'የእኩለ ሌሊት ሰማያዊ',cat:'blue',collection:'Blue Nile',collectionAm:'ሰማያዊ ቀለሞች',desc:'A deep navy textile with a softly weathered, light-catching texture.',descAm:'ጥልቅ የባሕር ኃይል ሰማያዊ ቀለም ከረቀቀ ነጸብራቅና ሸካራነት ጋር።',use:'Living rooms · Bedrooms',useAm:'ሳሎን · መኝታ ቤት'}
 ];
 
 let currentLanguage = localStorage.getItem('habiba-language') === 'am' ? 'am' : 'en';
 let activeFilter = 'all';
 const studioImages = new Set(
-  Array.from({ length: 20 }, (_, index) => `HB-${index + 101}`)
+  Array.from({ length: 21 }, (_, index) => `HB-${index + 101}`)
 );
 
 function fabricImage(code, size = 'thumb') {

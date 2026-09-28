@@ -69,7 +69,8 @@ const fabrics = [
   ['HB-117', 'Charcoal Velvet', 'Charcoal grey', 'grey'],
   ['HB-118', 'Oyster Satin', 'Oyster neutral', 'neutral'],
   ['HB-119', 'Botanical Lace', 'Blue botanical sheer', 'blue pattern'],
-  ['HB-120', 'Frosted Pearl', 'Pearl grey', 'grey']
+  ['HB-120', 'Frosted Pearl', 'Pearl grey', 'grey'],
+  ['HB-121', 'Midnight Weave', 'Deep navy texture', 'blue']
 ].map(([id, name, colour, categories]) => ({
   id,
   name,

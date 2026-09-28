@@ -18,7 +18,8 @@ const partnerFabrics = [
   {id:'HB-117',code:'AR-117',en:'Charcoal Velvet',am:'ከሰል ግራጫ',cat:'grey',collection:'Silver Textures',collectionAm:'ግራጫ ሸካራነቶች',desc:'A rich charcoal velvet with a light-catching pile.',descAm:'ብርሃንን በውበት የሚያንጸባርቅ ጥልቅ የከሰል ግራጫ ቬልቬት።',use:'Bedrooms · Boardrooms',useAm:'መኝታ ቤት · የስብሰባ ክፍል'},
   {id:'HB-118',code:'AR-118',en:'Oyster Satin',am:'ኦይስተር ነጸብራቅ',cat:'neutral',collection:'Warm Neutrals',collectionAm:'ሞቅ ያሉ ቀለሞች',desc:'A light oyster neutral with a graceful glow.',descAm:'ቀላል ኦይስተር ቀለም ከረጋ ያለ ነጸብራቅ ጋር።',use:'Dining rooms · Suites',useAm:'መመገቢያ · ስዊት'},
   {id:'HB-119',code:'AR-119',en:'Botanical Lace',am:'የቅጠል ጥለት ሼር',cat:'blue pattern',collection:'Light Sheers',collectionAm:'ብርሃን አሳላፊ ሼር',desc:'An airy open weave with a blue botanical motif.',descAm:'ከሰማያዊ የቅጠል ጥለት ጋር ብርሃንን የሚያሳልፍ ሼር።',use:'Living rooms · Verandas',useAm:'ሳሎን · በረንዳ'},
-  {id:'HB-120',code:'AR-120',en:'Frosted Pearl',am:'የቀዘቀዘ ዕንቁ',cat:'grey',collection:'Silver Textures',collectionAm:'ግራጫ ሸካራነቶች',desc:'A pearl-grey finish with a fine light-catching grain.',descAm:'ረቂቅ ነጸብራቅና የዕንቁ መልክ ያለው ፈዛዛ ግራጫ።',use:'Apartments · Offices',useAm:'አፓርታማ · ቢሮ'}
+  {id:'HB-120',code:'AR-120',en:'Frosted Pearl',am:'የቀዘቀዘ ዕንቁ',cat:'grey',collection:'Silver Textures',collectionAm:'ግራጫ ሸካራነቶች',desc:'A pearl-grey finish with a fine light-catching grain.',descAm:'ረቂቅ ነጸብራቅና የዕንቁ መልክ ያለው ፈዛዛ ግራጫ።',use:'Apartments · Offices',useAm:'አፓርታማ · ቢሮ'},
+  {id:'HB-121',code:'AR-121',en:'Midnight Weave',am:'የእኩለ ሌሊት ሰማያዊ',cat:'blue',collection:'Signature Blues',collectionAm:'ሰማያዊ ቀለሞች',desc:'A deep navy textile with a softly weathered, light-catching texture.',descAm:'ጥልቅ የባሕር ኃይል ሰማያዊ ቀለም ከረቀቀ ነጸብራቅና ሸካራነት ጋር።',use:'Living rooms · Bedrooms',useAm:'ሳሎን · መኝታ ቤት'}
 ];
 
 const grid = document.querySelector('.partner-grid');
